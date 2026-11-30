@@ -1,5 +1,11 @@
 # Food Service API
 
+[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=tulioanesio_food-service-api&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=tulioanesio_food-service-api)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=tulioanesio_food-service-api&metric=coverage)](https://sonarcloud.io/summary/new_code?id=tulioanesio_food-service-api)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=tulioanesio_food-service-api&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=tulioanesio_food-service-api)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=tulioanesio_food-service-api&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=tulioanesio_food-service-api)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=tulioanesio_food-service-api&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=tulioanesio_food-service-api)
+
 API REST desenvolvida em **NestJS**, **TypeScript**, **Prisma ORM** e **PostgreSQL** para gestão de operações de food service (usuários, autenticação JWT/RBAC, clientes, produtos, controle de estoque, pedidos, pagamentos com integração Stripe em modo de teste e relatórios gerenciais).
 
 ---
