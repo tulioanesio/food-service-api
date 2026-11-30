@@ -154,7 +154,7 @@ O sistema deve permitir consultar pedidos por periodo, cliente, status e identif
 
 **RF-23 - Registrar pagamento**
 
-O caixa deve poder registrar pagamento em dinheiro, Pix, cartao de credito, cartao de debito ou vale-alimentacao.
+O caixa deve poder registrar pagamento em dinheiro, Pix, cartao de credito ou cartao de debito.
 
 **RF-24 - Permitir pagamento parcial ou dividido**
 
